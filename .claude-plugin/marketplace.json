@@ -1,13 +1,23 @@
 {
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "seal-security-plugins",
+  "version": "1.0.0",
+  "description": "Seal Security plugins for Claude Code to automatically fix vulnerable dependencies in CI pipelines",
+  "owner": {
+    "name": "Seal Security",
+    "email": "support@seal.security"
+  },
   "plugins": [
     {
       "name": "seal-security",
       "description": "Install Seal Security CLI in CI pipelines to automatically fix vulnerable dependencies",
       "version": "1.0.0",
-      "source": {
-        "type": "git",
-        "url": "https://github.com/seal-community/claude-skill"
-      }
+      "author": {
+        "name": "Seal Security",
+        "email": "support@seal.security"
+      },
+      "source": ".",
+      "category": "security"
     }
   ]
 }
