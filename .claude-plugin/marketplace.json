@@ -16,7 +16,10 @@
         "name": "Seal Security",
         "email": "support@seal.security"
       },
-      "source": ".",
+      "source": {
+        "type": "local",
+        "path": "."
+      },
       "category": "security"
     }
   ]
