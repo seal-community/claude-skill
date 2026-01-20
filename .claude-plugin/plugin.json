@@ -1,0 +1,10 @@
+{
+  "name": "seal-security",
+  "description": "Install Seal Security CLI in CI pipelines to automatically fix vulnerable dependencies",
+  "version": "1.0.0",
+  "author": {
+    "name": "Seal Security"
+  },
+  "homepage": "https://seal.security",
+  "repository": "https://github.com/seal-community/cli"
+}

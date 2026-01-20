@@ -1,0 +1,13 @@
+{
+  "plugins": [
+    {
+      "name": "seal-security",
+      "description": "Install Seal Security CLI in CI pipelines to automatically fix vulnerable dependencies",
+      "version": "1.0.0",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/seal-community/claude-skill"
+      }
+    }
+  ]
+}
