@@ -1,10 +1,24 @@
 {
   "name": "seal-security",
-  "description": "Install Seal Security CLI in CI pipelines to automatically fix vulnerable dependencies",
-  "version": "1.0.0",
+  "displayName": "Seal Security",
+  "version": "2.0.0",
+  "description": "Remediate open-source dependency vulnerabilities with Seal's backported security patches for the package versions you already use, without major-version upgrades. Check package versions and lockfiles for CVEs and available sealed versions without signing in; sign in to Seal to manage remediation across your projects.",
   "author": {
-    "name": "Seal Security"
+    "name": "Seal Security",
+    "url": "https://www.seal.security"
   },
-  "homepage": "https://seal.security",
-  "repository": "https://github.com/seal-community/cli"
+  "homepage": "https://www.seal.security",
+  "repository": "https://github.com/seal-community/claude-skill",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "vulnerabilities",
+    "cve",
+    "dependencies",
+    "remediation",
+    "sca",
+    "patch"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.seal.security/privacy-policy"
 }
