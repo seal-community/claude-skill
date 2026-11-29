@@ -2,7 +2,7 @@
   "name": "seal-security",
   "displayName": "Seal Security",
   "version": "2.0.0",
-  "description": "Remediate open-source dependency vulnerabilities with Seal's backported security patches for the package versions you already use, without major-version upgrades. Check package versions and lockfiles for CVEs and available sealed versions without signing in; sign in to Seal to manage remediation across your projects.",
+  "description": "Open source. Signed, sealed, delivered. Seal fixes vulnerabilities in the exact open-source versions you run, with no migration, no code changes and no forced upgrades, whether the code is written by engineers or AI. Check package versions and lockfiles for CVEs and sealed versions without signing in; sign in to Seal to manage remediation across your projects.",
   "author": {
     "name": "Seal Security",
     "url": "https://www.seal.security"

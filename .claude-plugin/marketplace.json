@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "seal-security",
-      "description": "Remediate open-source dependency vulnerabilities with Seal's backported security patches, without major-version upgrades.",
+      "description": "Trusted open source for the AI era. Sealed versions fix vulnerabilities in the exact open-source versions you run, with no migration, no code changes and no forced upgrades.",
       "version": "2.0.0",
       "author": {
         "name": "Seal Security",
