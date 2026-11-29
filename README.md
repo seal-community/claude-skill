@@ -24,7 +24,7 @@ Supported package managers include npm, PyPI, Maven, NuGet, Go, RubyGems and Com
 
 ## Try it
 
-In Claude Code, run **/seal-check-dependencies** to check the project's lockfiles, or ask Claude:
+In Claude Code, run **/seal-security:seal-check-dependencies** to check the project's lockfiles, or ask Claude:
 
 - "Our scanner flagged log4j-core 2.14.1, but we can't risk a major-version upgrade before our change freeze. Can we patch it in place?"
 - "Find security fixes for requests==2.25.1, urllib3==1.26.4 and jinja2==2.11.2 without disruptive upgrades."
@@ -57,7 +57,7 @@ The plugin connects to `https://mcp.sealsecurity.io/mcp/claude`. Package lookups
 | `.claude-plugin/marketplace.json` | Marketplace entry for `/plugin marketplace add` |
 | `.mcp.json` | Seal's MCP server |
 | `skills/check-dependencies/SKILL.md` | How the agent checks dependencies, pins sealed versions and requests fixes |
-| `commands/seal-check-dependencies.md` | The `/seal-check-dependencies` command |
+| `commands/seal-check-dependencies.md` | The `/seal-security:seal-check-dependencies` command |
 | `assets/logo.png` | Logo |
 
 ## Support
