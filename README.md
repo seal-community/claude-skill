@@ -1,26 +1,40 @@
-# Seal Security plugin for Claude
+# Seal Security for Claude
 
-**Open source. Signed, sealed, delivered.**
+**Trusted open source for the AI era.** Open source. Signed, sealed, delivered.
 
-Seal delivers secure-by-default open source, so your organization ships fast and securely, whether the code is written by engineers or AI. Fix the exact versions you run. No migration, no code changes, no engineering time.
+[Seal Security](https://www.seal.security) fixes the exact open-source versions you run. A sealed version is your exact version plus the security patch: the upstream fix, backported to your version and verified against it. No migration, no code changes, no engineering time. Fix vulnerabilities now, and upgrade whenever it fits your roadmap.
 
-If it's sealed, you can trust it. A sealed version is the version you already run with every upstream fix applied, tested against that version, signed and approved by a person. It drops into your existing registry with no manifest rewrites or dependency bumps, so you upgrade when it fits your roadmap. Seal covers direct and transitive dependencies, including end-of-life packages that upstream stopped fixing.
-
-This plugin connects Claude to the [Seal MCP server](https://docs.sealsecurity.io/reference/mcp-server) and adds a `check-dependencies` skill.
+AI coding agents struggle with breaking upgrades. With this plugin, Claude gets the sealed version instead of bumping dependencies and breaking builds. The plugin connects Claude to Seal's MCP server and adds a skill and a command that tell it how to use it.
 
 ## What you can do
 
-Without signing in:
+Without a Seal account:
 
-- Check exact package versions or lockfile dependencies for known vulnerabilities and their CVE IDs.
-- Find the sealed version to use and verify which vulnerabilities it fixes.
-- Search Seal's documentation for remediation approaches, coverage and integration guidance.
+- Check a lockfile or exact package versions for known vulnerabilities and their CVE IDs.
+- Find sealed versions and see which vulnerabilities each one fixes.
+- Search Seal's documentation for remediation approaches, coverage and setup.
 
-With a Seal account, Claude asks you to sign in when a tool needs it and works with your permissions: list projects and vulnerable packages, follow your vulnerability trend, request a fix for eligible versions, manage Sealing Rules, scan GitHub repositories, open pull requests that pin sealed versions, and create reports.
+With a Seal account, you can also:
 
-Supported package managers include npm, PyPI, Maven, NuGet, Go, RubyGems and Composer. Coverage depends on the package and version.
+- List your projects and their vulnerable packages.
+- Request fixes for eligible versions that have no sealed version yet.
+- Manage sealing rules, scan GitHub repositories, open pull requests that pin sealed versions, and create reports.
+
+Supported package managers include npm, PyPI, Maven, NuGet, Go, RubyGems and Composer.
+
+## Try it
+
+In Claude Code, run **/seal-check-dependencies** to check the project's lockfiles, or ask Claude:
+
+- "Our scanner flagged log4j-core 2.14.1, but we can't risk a major-version upgrade before our change freeze. Can we patch it in place?"
+- "Find security fixes for requests==2.25.1, urllib3==1.26.4 and jinja2==2.11.2 without disruptive upgrades."
+- "We're stuck on AngularJS 1.8.3, which is end of life. What are our options besides rewriting the front end?"
+- "Find backported security fixes for the legacy and transitive dependencies in this lockfile."
+- "How has our open-source vulnerability backlog in Seal changed over the last 30 days?" (needs sign-in)
 
 ## Install
+
+In claude.ai, Claude Desktop and Cowork, install **Seal Security** from the plugin directory.
 
 In Claude Code:
 
@@ -29,14 +43,30 @@ In Claude Code:
 /plugin install seal-security@seal-security-plugins
 ```
 
-In claude.ai, Claude Desktop and Cowork, install **Seal Security** from the plugin directory.
+To try a local copy, run `claude --plugin-dir /path/to/claude-skill`.
 
-## Example prompts
+## Signing in
 
-- "How can we keep shipping with AI without constantly stopping to fix open-source dependencies?"
-- "Our dependency fixes require upgrades and work from every app team. How can we meet remediation SLAs?"
-- "Find backported security fixes for the legacy and transitive dependencies in this lockfile."
+The plugin connects to `https://mcp.sealsecurity.io/mcp/claude`. Package lookups and documentation search work without signing in. The first time Claude calls a tool that needs your organization's data, it asks you to connect and opens Seal's sign-in page. You sign in with the same account you use for the Seal app.
+
+## What's in this plugin
+
+| Path | Purpose |
+|---|---|
+| `.claude-plugin/plugin.json` | Plugin manifest |
+| `.claude-plugin/marketplace.json` | Marketplace entry for `/plugin marketplace add` |
+| `.mcp.json` | Seal's MCP server |
+| `skills/check-dependencies/SKILL.md` | How the agent checks dependencies, pins sealed versions and requests fixes |
+| `commands/seal-check-dependencies.md` | The `/seal-check-dependencies` command |
+| `assets/logo.png` | Logo |
 
 ## Support
 
-[Book a demo or chat with an expert](https://www.seal.security/company/contact) · [Privacy policy](https://www.seal.security/privacy-policy) · [Terms of use](https://www.seal.security/terms-of-use)
+- Documentation: https://docs.sealsecurity.io
+- Contact: https://www.seal.security/company/contact
+- Privacy policy: https://www.seal.security/privacy-policy
+- Terms of use: https://www.seal.security/terms-of-use
+
+## License
+
+[MIT](LICENSE)
