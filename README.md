@@ -58,7 +58,6 @@ The plugin connects to `https://mcp.sealsecurity.io/mcp/claude`. Package lookups
 | `.mcp.json` | Seal's MCP server |
 | `skills/check-dependencies/SKILL.md` | How the agent checks dependencies, pins sealed versions and requests fixes |
 | `commands/seal-check-dependencies.md` | The `/seal-security:seal-check-dependencies` command |
-| `assets/logo.png` | Logo |
 
 ## Support
 
