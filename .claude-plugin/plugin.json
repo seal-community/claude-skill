@@ -21,6 +21,6 @@
     "sca",
     "mcp"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://www.seal.security/privacy-policy"
 }
